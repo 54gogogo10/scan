@@ -1,0 +1,30 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(powershell *)",
+      "Bash(cd /d D:\\\\cc\\\\scan)",
+      "Bash(python -c \"import py_compile; py_compile.compile\\('scan.py', doraise=True\\); print\\('scan.py: OK'\\)\")",
+      "Bash(python *)",
+      "Bash(echo \"Exit: $?\")",
+      "Bash(dist/scan.exe -t 127.0.0.1 -p 22,80,135,443,445 -T 1.0)",
+      "Bash(dist/scan.exe -t 8.8.8.8 -p 53 --udp -T 2.0)",
+      "Bash(bash build.bat)",
+      "Bash(cmd.exe /c build.bat)",
+      "Bash(pip install *)",
+      "Bash(pyinstaller --onefile --console --name scan --add-data \"scanner;scanner\" --clean scan.py)",
+      "Bash(dist/scan.exe -t 127.0.0.1 -p 135,445 -l -T 1.0)",
+      "Bash(dist/scan.exe -t 127.0.0.1 -p 22,80,135,443,445 -l -T 1.0)",
+      "Bash(xargs cat *)",
+      "Bash(rm -f scan-20260504-012656.log scan-20260504-012655.log scan-20260504-013027.log)",
+      "Bash(ls scan-*.log)",
+      "Bash(pyinstaller --onefile --windowed --name scan-gui --add-data \"scanner;scanner\" --hidden-import tkinter --hidden-import tkinter.scrolledtext --clean scan-gui.py)",
+      "Bash(start scan-gui.exe)",
+      "Bash(tasklist //FI \"IMAGENAME eq scan-gui.exe\")",
+      "Bash(taskkill //F //IM scan-gui.exe)",
+      "Bash(pip show *)",
+      "Bash(git init *)",
+      "Bash(Get-ChildItem -Name -Force)",
+      "Bash(git add *)"
+    ]
+  }
+}
